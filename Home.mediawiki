@@ -1,9 +1,9 @@
 Welcome to the hello wiki!
 {| class="wikitable"
-！ 语言
-！ 循环的种类
-！灵活度
-！ 检查位置
+! 语言
+! 循环的种类
+! 灵活度
+! 检查位置
 |-
 | Visual Basic
 | For-Next
