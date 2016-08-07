@@ -3,15 +3,14 @@ Welcome to the hello wiki!
 | 语言
 | 循环的种类
 | 灵活度
-| style="text-align:right;"| 检查位置
+| 检查位置
 |-
 | Visual Basic
 | For-Next
 | 严格
-| style="text-align:right;"| 开始
-|- style="font-style: italic; color: green;"
+| 开始
 | 
 | While-Wend
 | 灵活
-| style="text-align:right;"| 开始
+| 开始
 |}
