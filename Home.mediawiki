@@ -1,5 +1,6 @@
-Welcome to the hello wiki!
-{| class="wikitable" style="color: black; background-color:#ffffcc;"
+======灵活度和检查位置决定选择循环的种类。======
+*循环的种类列表如下：
+{| class="wikitable"
 ! 语言
 ! 循环的种类
 ! 灵活度
