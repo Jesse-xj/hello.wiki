@@ -1,5 +1,5 @@
 Welcome to the hello wiki!
-{| class="wikitable" |style="color: black; background-color: orange;"
+{| class="wikitable" style="color: black; background-color: orange;"
 ! 语言
 ! 循环的种类
 ! 灵活度
