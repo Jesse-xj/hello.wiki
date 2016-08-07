@@ -14,4 +14,34 @@ Welcome to the hello wiki!
 | While-Wend
 | 灵活
 | 开始
+|- 
+| 
+| Do-Loop-While
+| 灵活
+| 开始或结尾
+|- 
+| 
+| For-Each
+| 严格
+| 开始
+|- 
+| C,C++,C#,Java
+| for
+| 灵活
+| 开始
+|- 
+| 
+| While
+| 灵活
+| 开始
+|- 
+| 
+| do-While
+| 灵活
+| 结尾
+|- 
+| 
+| foreach
+| 严格
+| 开始
 |}
